@@ -1,0 +1,9 @@
+
+> wavemloom-svg-audio@1.0.0 size
+> node scripts/size-budget.mjs
+
+index-3A9oPGxX.css               raw    7396 B   gzip   2359 B  [css]
+index-jNSXq9uu.js                raw   28399 B   gzip  11248 B  [js]
+index.html                       raw    5815 B   gzip   2363 B
+JS gzip = 11248 B（预算 61440 B）· CSS gzip = 2359 B（预算 16384 B）· HTML gzip = 2363 B
+PASS 体积在预算内

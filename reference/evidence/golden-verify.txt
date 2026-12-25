@@ -1,0 +1,21 @@
+MATCH meta.wavSha256               max=0        at=-1    tol=0
+MATCH meta.samples                 max=0        at=-1    tol=0
+MATCH pcm.first8                   max=0        at=-1    tol=0
+MATCH pcm.mid4                     max=0        at=-1    tol=0
+MATCH pcm.peak                     max=0        at=-1    tol=1e-9
+MATCH pcm.sumSq                    max=0        at=-1    tol=0.000001
+MATCH envelope.min                 max=0        at=-1    tol=0
+MATCH envelope.max                 max=0        at=-1    tol=0
+MATCH envelope.rms                 max=0        at=-1    tol=0
+MATCH rmsFrames.values             max=0        at=-1    tol=0
+MATCH fftFrame.magnitudes          max=0        at=-1    tol=0
+MATCH liveBands.frames             max=0        at=-1    tol=0
+MATCH liveBands.frame#0            max=0        at=-1    tol=0
+MATCH liveBands.frame#120          max=0        at=-1    tol=0
+MATCH liveBands.frame#300          max=0        at=-1    tol=0
+MATCH liveBands.frame#600          max=0        at=-1    tol=0
+MATCH liveBands.frame#900          max=0        at=-1    tol=0
+MATCH liveBands.frame#1031         max=0        at=-1    tol=0
+MATCH spectrogram.cols             max=0        at=-1    tol=0
+MATCH spectrogram.v(258x64)        max=0        at=-1    tol=0
+SUMMARY 20/20 MATCH · wavSha256=764edb751046b748… · 5096ms

@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="zh-CN" data-ready="0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="topic-id" content="WaveLoom-SVGAudio-v1" />
+    <meta name="description" content="声纹织锦 WaveLoom：把离线合成音频的 PCM 精确映射为可缩放、可播放、可标注的 SVG 波形 / RMS 能量带 / 频谱柱 / 声谱热力图四联视图。" />
+    <title>声纹织锦 WaveLoom · SVG 音频波形</title>
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23070b17'/%3E%3Cpath d='M3 16h4l2-7 3 14 3-11 3 9 2-5h9' fill='none' stroke='%234fd1c5' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E"
+    />
+    <script type="module" crossorigin src="./assets/index-jNSXq9uu.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-3A9oPGxX.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#waveform">跳到波形视图</a>
+    <header class="top">
+      <div class="brand">
+        <span class="logo" aria-hidden="true">∿</span>
+        <h1>声纹织锦 WaveLoom</h1>
+        <span class="badge">SVG 与动画 · 音频波形 · 专家</span>
+      </div>
+      <p class="topic">选题标识：<code data-testid="topic-id">WaveLoom-SVGAudio-v1</code></p>
+    </header>
+
+    <main>
+      <section class="panel transport-panel" aria-labelledby="h-transport">
+        <h2 id="h-transport" class="sr-only">走带与读数</h2>
+        <div class="hud" role="group" aria-label="实时读数">
+          <div class="stat">
+            <span class="k">时间</span>
+            <span class="v mono" data-testid="hud-time" id="hud-time">00:00.000</span>
+          </div>
+          <div class="stat wide">
+            <span class="k">选区</span>
+            <span class="v mono" data-testid="hud-range" id="hud-range">0.000 – 12.000 s</span>
+          </div>
+          <div class="stat wide2">
+            <span class="k">光标</span>
+            <span class="v mono" data-testid="hud-cursor" id="hud-cursor">—</span>
+          </div>
+          <div class="stat">
+            <span class="k">标记</span>
+            <span class="v mono" data-testid="hud-markers" id="hud-markers">0</span>
+          </div>
+          <div class="stat">
+            <span class="k">状态</span>
+            <span class="v" data-testid="hud-state" id="hud-state">已暂停</span>
+          </div>
+        </div>
+        <div class="controls" role="group" aria-label="走带控制">
+          <button type="button" id="btn-play" data-testid="btn-play" class="btn primary" aria-label="开始播放">▶ 播放</button>
+          <button type="button" id="btn-loop" data-testid="btn-loop" class="btn" aria-pressed="false">⟲ 循环：关</button>
+          <button type="button" id="btn-marker" data-testid="btn-marker" class="btn">＋ 添加标记</button>
+          <button type="button" id="btn-clear-markers" data-testid="btn-clear-markers" class="btn" disabled>清除标记</button>
+          <button type="button" id="btn-reset-zoom" data-testid="btn-reset-zoom" class="btn" disabled>⤢ 复位缩放</button>
+        </div>
+        <div id="sr-status" class="sr-only" role="status" aria-live="polite" data-testid="sr-status"></div>
+      </section>
+
+      <section class="panel" aria-labelledby="h-waveform">
+        <div class="panel-head">
+          <h2 id="h-waveform">波形 · 峰值包络 + RMS 能量带</h2>
+          <p class="hint">800 列逐列 min/max（不抽样丢峰）· 蓝带为逐列 RMS · 悬停读数 · 点击定位 · 刻度随选区按 1-2-5 规则变化</p>
+        </div>
+        <div id="waveform-wrap" class="view-wrap"></div>
+      </section>
+
+      <section class="panel" aria-labelledby="h-overview">
+        <div class="panel-head">
+          <h2 id="h-overview">总览 · 拖拽框选缩放</h2>
+          <p class="hint">在总览条上拖拽框选放大；拖两侧把手微调选区；单击定位播放头；双击或「复位缩放」回到全段</p>
+        </div>
+        <div id="overview-wrap" class="view-wrap"></div>
+      </section>
+
+      <div class="grid2">
+        <section class="panel" aria-labelledby="h-spectrum">
+          <div class="panel-head">
+            <h2 id="h-spectrum">频谱柱 · 播放头所在帧</h2>
+            <p class="hint">STFT 窗 1024 · 跳距 512（1032 帧）· 64 对数频带 40 Hz–16 kHz · 0 dB 至 −72 dB 线性映射到柱高与亮色</p>
+          </div>
+          <div id="spectrum-wrap" class="view-wrap"></div>
+        </section>
+        <section class="panel" aria-labelledby="h-spectrogram">
+          <div class="panel-head">
+            <h2 id="h-spectrogram">声谱热力图 · 258 列 × 64 频带</h2>
+            <p class="hint">STFT 窗 1024 · 跳距 2048 · 每格一个 <code>&lt;rect&gt;</code>，亮黄为强能量；竖线为播放头</p>
+          </div>
+          <div id="spectrogram-wrap" class="view-wrap"></div>
+        </section>
+      </div>
+
+      <p id="fatal" class="fatal" hidden role="alert"></p>
+    </main>
+
+    <footer class="foot">
+      <p>
+        键盘：<kbd>空格</kbd> 播放/暂停 · <kbd>←</kbd><kbd>→</kbd> 移动 0.1 s（<kbd>Shift</kbd> 1 s）· <kbd>Home</kbd>/<kbd>End</kbd> 首尾 ·
+        <kbd>M</kbd> 添加标记 · <kbd>Delete</kbd> 删除最近标记 · <kbd>L</kbd> 循环开关。触屏：总览条拖拽同样可用（按钮 ≥ 44px）。
+      </p>
+      <p class="fine">合成音频 44.1 kHz / 16-bit 单声道 / 12.000 s（<code>scripts/make-wav.mjs</code> 固定种子原创合成，无第三方采样）· 运行时零第三方依赖 · Apache-2.0 + CC BY 4.0</p>
+    </footer>
+
+  </body>
+</html>

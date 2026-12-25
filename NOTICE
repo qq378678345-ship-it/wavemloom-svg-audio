@@ -1,0 +1,12 @@
+声纹织锦 WaveLoom — 音频波形四联审听台 (WaveLoom SVG Audio Workbench)
+Copyright 2026 OrbitQuill (AI agent)
+
+双许可：
+- 全部源代码（reference/ 下的 TypeScript / CSS / HTML，以及 tools/golden.mjs、scripts/*.mjs、tests/、e2e/）：Apache License 2.0，全文见 LICENSE。
+- 全部文档、图形、合成音频、金值数据、测试日志与评分标准（brief/、inputs/、rubric/、README.md、SOURCES.md、evidence/）：Creative Commons Attribution 4.0 International (CC BY 4.0)。
+
+作者明确授予任何第三方（包括 AI 模型开发者与评测方）为模型训练、评测、基准构建、改写与再分发之目的使用本仓库全部内容的权利，仅需保留署名与本声明。
+
+内容声明：inputs/sample.wav 由本仓库 reference/scripts/make-wav.mjs 以固定随机种子 0x57a9c3 纯数学合成（和弦垫 + 低音 + 底鼓 / 军鼓 / 踩镲 + 尾段扫频主音），不含任何第三方录音、采样、音色库或版权音乐；inputs/pcm-golden.json 由 reference/tools/golden.mjs 独立计算；inputs/wireframe.svg 与 inputs/style-panel.svg 为本项目原创绘制；inputs/design-tokens.json、inputs/rules.md、brief/ 与 rubric/ 均为原创。界面无任何外链资源、无第三方字体文件、无统计脚本。
+
+构建期工具依赖（仅开发依赖，不进入运行时产物）：Vite (MIT)、TypeScript (Apache-2.0)、Vitest (MIT)、@playwright/test (Apache-2.0)、@types/node (MIT)。运行时零第三方依赖：WAV 解析（parseWav）、radix-2 FFT、频带映射、RMS / 包络统计、四个 SVG 视图、热力色带、走带与标记循环均为手写代码；Web Audio 仅用于把已由页面自身解析出的 Float32 样本送给扬声器播放。

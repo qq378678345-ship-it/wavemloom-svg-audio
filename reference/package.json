@@ -1,0 +1,26 @@
+{
+  "name": "wavemloom-svg-audio",
+  "private": true,
+  "version": "1.0.0",
+  "description": "声纹织锦 WaveLoom —— 离线合成音频的 PCM → SVG 四联视图（峰值包络 + RMS 能量带 / 频谱柱 / 声谱热力图），手写 FFT、金值逐点对账、缩放选区与标记循环（运行时零第三方依赖）",
+  "type": "module",
+  "license": "Apache-2.0",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host 127.0.0.1 --port 4177 --strictPort",
+    "test": "vitest run",
+    "test:e2e": "playwright test",
+    "golden": "node tools/golden.mjs",
+    "golden:verify": "node tools/golden.mjs --verify",
+    "size": "node scripts/size-budget.mjs",
+    "startup": "node scripts/startup-probe.mjs"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.49.1",
+    "@types/node": "^22.10.2",
+    "typescript": "^5.6.3",
+    "vite": "^6.0.7",
+    "vitest": "^2.1.8"
+  }
+}

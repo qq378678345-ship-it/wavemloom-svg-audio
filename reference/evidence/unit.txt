@@ -1,0 +1,16 @@
+ RUN  v2.1.9 C:/Users/Lumia/WorkBuddy/2026-12-25-14-08-28/deliverables/wavem/reference
+ ✓ tests/transport.test.ts (12 tests) 32ms
+ ✓ tests/color.test.ts (6 tests) 41ms
+ ✓ tests/contrast.test.ts (10 tests) 59ms
+ ✓ tests/timeline.test.ts (9 tests) 72ms
+ ✓ tests/wav.test.ts (6 tests) 75ms
+ ✓ tests/fft.test.ts (8 tests) 240ms
+ ✓ tests/bands.test.ts (9 tests) 388ms
+ ✓ tests/waveform.test.ts (9 tests) 472ms
+ ✓ tests/golden.test.ts (7 tests) 5815ms
+   ✓ 金值文件 pcm-golden.json 的自洽性与独立可复现性 > 取值域：包络 ∈ [-1,1]、RMS ≥ 0、频带值 ∈ [0,1] 且 6 位小数 865ms
+   ✓ 金值文件 pcm-golden.json 的自洽性与独立可复现性 > 金值由独立工具重算可逐项复现（node tools/golden.mjs --verify 退出码 0） 4934ms
+ Test Files  9 passed (9)
+      Tests  76 passed (76)
+   Start at  02:05:58
+   Duration  7.34s (transform 1.35s, setup 0ms, collect 2.58s, tests 7.19s, environment 4ms, prepare 4.82s)

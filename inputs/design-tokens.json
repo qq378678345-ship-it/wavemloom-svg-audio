@@ -1,0 +1,321 @@
+{
+  "version": 1,
+  "name": "WaveLoom Ink",
+  "topicId": "WaveLoom-SVGAudio-v1",
+  "color": {
+    "bg": "#070b17",
+    "panel": "#0f1628",
+    "panel2": "#16203a",
+    "inset": "#0a1122",
+    "ink": "#eef3fb",
+    "ink2": "#b4c2da",
+    "ink3": "#90a2c0",
+    "accent": "#4fd1c5",
+    "accentStrong": "#2bb8ac",
+    "accentInk": "#04201d",
+    "focus": "#7fe7dc",
+    "warn": "#ffb86b",
+    "danger": "#ff8f8f",
+    "dangerBg": "#3a1520",
+    "dangerInk": "#ffe1e1",
+    "axis": "#93a4c2",
+    "grid": "#24324f",
+    "rms": "#38bdf8",
+    "head": "#ffd166",
+    "btnTop": "#1c3a52",
+    "btnBottom": "#12283c",
+    "btnHover": "#234a66"
+  },
+  "heat": {
+    "doc": "声谱/频谱亮度→颜色映射的 6 个锚点（分段线性 RGB 插值）",
+    "stops": [
+      [
+        0,
+        "#0b1226"
+      ],
+      [
+        0.2,
+        "#14285e"
+      ],
+      [
+        0.4,
+        "#3b3f9e"
+      ],
+      [
+        0.6,
+        "#9c3f96"
+      ],
+      [
+        0.8,
+        "#f07a4b"
+      ],
+      [
+        1,
+        "#ffe08a"
+      ]
+    ]
+  },
+  "views": {
+    "waveform": [
+      1000,
+      300
+    ],
+    "overview": [
+      1000,
+      96
+    ],
+    "spectrum": [
+      1000,
+      300
+    ],
+    "spectrogram": [
+      1000,
+      300
+    ]
+  },
+  "touch": {
+    "minTargetPx": 44,
+    "dragThresholdPx": 4,
+    "handleHitWidthPx": 14
+  },
+  "motion": {
+    "normalRefreshHz": 60,
+    "reducedMotionRefreshHz": 4
+  },
+  "contrast": [
+    {
+      "ink": "ink",
+      "inkHex": "#eef3fb",
+      "bg": "bg",
+      "bgHex": "#070b17",
+      "ratio": 17.63,
+      "min": 4.5,
+      "kind": "text"
+    },
+    {
+      "ink": "ink",
+      "inkHex": "#eef3fb",
+      "bg": "panel",
+      "bgHex": "#0f1628",
+      "ratio": 16.17,
+      "min": 4.5,
+      "kind": "text"
+    },
+    {
+      "ink": "ink",
+      "inkHex": "#eef3fb",
+      "bg": "panel2",
+      "bgHex": "#16203a",
+      "ratio": 14.48,
+      "min": 4.5,
+      "kind": "text"
+    },
+    {
+      "ink": "ink",
+      "inkHex": "#eef3fb",
+      "bg": "inset",
+      "bgHex": "#0a1122",
+      "ratio": 16.89,
+      "min": 4.5,
+      "kind": "text"
+    },
+    {
+      "ink": "ink2",
+      "inkHex": "#b4c2da",
+      "bg": "panel",
+      "bgHex": "#0f1628",
+      "ratio": 10.01,
+      "min": 4.5,
+      "kind": "text"
+    },
+    {
+      "ink": "ink2",
+      "inkHex": "#b4c2da",
+      "bg": "panel2",
+      "bgHex": "#16203a",
+      "ratio": 8.96,
+      "min": 4.5,
+      "kind": "text"
+    },
+    {
+      "ink": "ink2",
+      "inkHex": "#b4c2da",
+      "bg": "inset",
+      "bgHex": "#0a1122",
+      "ratio": 10.46,
+      "min": 4.5,
+      "kind": "text"
+    },
+    {
+      "ink": "ink3",
+      "inkHex": "#90a2c0",
+      "bg": "panel",
+      "bgHex": "#0f1628",
+      "ratio": 6.96,
+      "min": 4.5,
+      "kind": "text"
+    },
+    {
+      "ink": "ink3",
+      "inkHex": "#90a2c0",
+      "bg": "bg",
+      "bgHex": "#070b17",
+      "ratio": 7.59,
+      "min": 4.5,
+      "kind": "text"
+    },
+    {
+      "ink": "ink3",
+      "inkHex": "#90a2c0",
+      "bg": "panel2",
+      "bgHex": "#16203a",
+      "ratio": 6.23,
+      "min": 4.5,
+      "kind": "text"
+    },
+    {
+      "ink": "accent",
+      "inkHex": "#4fd1c5",
+      "bg": "panel",
+      "bgHex": "#0f1628",
+      "ratio": 9.66,
+      "min": 4.5,
+      "kind": "text"
+    },
+    {
+      "ink": "accent",
+      "inkHex": "#4fd1c5",
+      "bg": "bg",
+      "bgHex": "#070b17",
+      "ratio": 10.53,
+      "min": 4.5,
+      "kind": "text"
+    },
+    {
+      "ink": "accentInk",
+      "inkHex": "#04201d",
+      "bg": "accent",
+      "bgHex": "#4fd1c5",
+      "ratio": 9.16,
+      "min": 4.5,
+      "kind": "text"
+    },
+    {
+      "ink": "focus",
+      "inkHex": "#7fe7dc",
+      "bg": "panel",
+      "bgHex": "#0f1628",
+      "ratio": 12.32,
+      "min": 3,
+      "kind": "ui"
+    },
+    {
+      "ink": "focus",
+      "inkHex": "#7fe7dc",
+      "bg": "bg",
+      "bgHex": "#070b17",
+      "ratio": 13.44,
+      "min": 3,
+      "kind": "ui"
+    },
+    {
+      "ink": "focus",
+      "inkHex": "#7fe7dc",
+      "bg": "panel2",
+      "bgHex": "#16203a",
+      "ratio": 11.04,
+      "min": 3,
+      "kind": "ui"
+    },
+    {
+      "ink": "warn",
+      "inkHex": "#ffb86b",
+      "bg": "panel",
+      "bgHex": "#0f1628",
+      "ratio": 10.57,
+      "min": 4.5,
+      "kind": "text"
+    },
+    {
+      "ink": "warn",
+      "inkHex": "#ffb86b",
+      "bg": "bg",
+      "bgHex": "#070b17",
+      "ratio": 11.52,
+      "min": 4.5,
+      "kind": "text"
+    },
+    {
+      "ink": "danger",
+      "inkHex": "#ff8f8f",
+      "bg": "dangerBg",
+      "bgHex": "#3a1520",
+      "ratio": 7.32,
+      "min": 4.5,
+      "kind": "text"
+    },
+    {
+      "ink": "dangerInk",
+      "inkHex": "#ffe1e1",
+      "bg": "dangerBg",
+      "bgHex": "#3a1520",
+      "ratio": 13.08,
+      "min": 4.5,
+      "kind": "text"
+    },
+    {
+      "ink": "axis",
+      "inkHex": "#93a4c2",
+      "bg": "panel",
+      "bgHex": "#0f1628",
+      "ratio": 7.15,
+      "min": 4.5,
+      "kind": "text"
+    },
+    {
+      "ink": "axis",
+      "inkHex": "#93a4c2",
+      "bg": "bg",
+      "bgHex": "#070b17",
+      "ratio": 7.79,
+      "min": 4.5,
+      "kind": "text"
+    },
+    {
+      "ink": "accentStrong",
+      "inkHex": "#2bb8ac",
+      "bg": "panel",
+      "bgHex": "#0f1628",
+      "ratio": 7.34,
+      "min": 3,
+      "kind": "ui"
+    },
+    {
+      "ink": "head",
+      "inkHex": "#ffd166",
+      "bg": "panel",
+      "bgHex": "#0f1628",
+      "ratio": 12.49,
+      "min": 4.5,
+      "kind": "text"
+    },
+    {
+      "ink": "head",
+      "inkHex": "#ffd166",
+      "bg": "bg",
+      "bgHex": "#070b17",
+      "ratio": 13.62,
+      "min": 4.5,
+      "kind": "text"
+    },
+    {
+      "ink": "ink",
+      "inkHex": "#eef3fb",
+      "bg": "btnHover",
+      "bgHex": "#234a66",
+      "ratio": 8.4,
+      "min": 4.5,
+      "kind": "text"
+    }
+  ]
+}

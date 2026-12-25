@@ -1,0 +1,9 @@
+node_modules/
+reference/test-results/
+reference/playwright-report/
+reference/blob-report/
+*.tsbuildinfo
+.DS_Store
+Thumbs.db
+reference/_smoke*.mjs
+reference/scripts/.probe*.mjs

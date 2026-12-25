@@ -1,0 +1,18 @@
+
+Running 12 tests using 1 worker
+
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok  1 e2e\wavem.spec.ts:122:1 › 01 首屏：四联 SVG 一次渲染完成、初始读数正确、无外链无报错无横向溢出 (1.8s)
+  ok  2 e2e\wavem.spec.ts:232:1 › 02 数值对账：浏览器内包络 / live 频带 / 声谱矩阵 / 首帧频谱柱与独立金值一致 (1.4s)
+  ok  3 e2e\wavem.spec.ts:289:1 › 03 播放 / 暂停：播放头与读数推进、暂停后冻结、音画同步或时钟兜底 (3.3s)
+  ok  4 e2e\wavem.spec.ts:333:1 › 04 键盘：空格播停、方向键 ±0.1 s、Shift ±1 s、Home/End、播到末尾自动停止并可重播 (2.4s)
+  ok  5 e2e\wavem.spec.ts:387:1 › 05 悬停读数与点击定位：读数与金值列 RMS 一致、单击波形移动播放头 (1.0s)
+  ok  6 e2e\wavem.spec.ts:424:1 › 06 框选缩放：3–9 s 选区、刻度 1-2-5 重算、800 列包络按子区间重采样、把手拖拽与复位 (1.8s)
+  ok  7 e2e\wavem.spec.ts:510:1 › 07 标记与循环：M 加标记、L 开循环、播放到区间末端回绕、Delete 删最近、清空 (2.8s)
+  ok  8 e2e\wavem.spec.ts:603:1 › 08 频谱柱与声谱联动：播放头 1.4 s → live 帧 120，柱值与金值逐带一致、竖线定位正确 (1.6s)
+  ok  9 e2e\wavem.spec.ts:650:1 › 09 播放时频谱柱与三处播放头同步推进 (2.3s)
+  ok 10 e2e\wavem.spec.ts:679:1 › 10 prefers-reduced-motion：不启动 rAF、播放头 4 Hz 离散刷新、过渡全部取消 (2.1s)
+  ok 11 e2e\wavem.spec.ts:713:1 › 11 可访问性与控件三态：焦点环 3px 琥珀青、hover 变色、disabled 0.42/not-allowed、aria-live 播报 (1.2s)
+  ok 12 e2e\wavem.spec.ts:789:1 › 12 移动端 390×844：单列堆叠、无横向溢出、触控目标 ≥ 44px、点按可播放 (2.2s)
+
+  12 passed (27.4s)

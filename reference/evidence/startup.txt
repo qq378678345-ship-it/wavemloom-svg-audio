@@ -1,0 +1,10 @@
+
+> wavemloom-svg-audio@1.0.0 startup
+> node scripts/startup-probe.mjs
+
+run 1: computeMs=241.2 bootMs=600 readyAt=928 DCL=136 cells=16512 bars=64
+run 2: computeMs=217.8 bootMs=429 readyAt=868 DCL=182 cells=16512 bars=64
+run 3: computeMs=224.4 bootMs=593 readyAt=805 DCL=60 cells=16512 bars=64
+runs computeMs=[241.2, 217.8, 224.4] bootMs=[600, 429, 593] readyAtMs=[928, 868, 805]
+median computeMs=224.4 ms（阈值 ≤ 500）· median bootMs=593 ms（阈值 ≤ 1500）· median readyAt=868 ms · console/page errors=0
+PASS 首屏预算达标
